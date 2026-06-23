@@ -93,4 +93,25 @@ zip -r interview-platform.zip . -x "node_modules/*" "frontend/node_modules/*" "t
 ```
 
 Send the resulting `interview-platform.zip` to your friend. They can extract it, follow this `README.md`, and run it instantly!
-# interview-platform
+
+---
+
+## 📷 Screenshots
+
+Below are some previews of the AI Interview Platform interface:
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Configure Interview Session
+![Configure Interview](screenshots/select_interview.png)
+
+### 3. Question Screen (AI Assessment)
+![Question Screen](screenshots/question_screen.png)
+
+### 4. Scorecard & Detailed Response Report
+![Detailed Report](screenshots/result.png)
+
+### 5. Candidate Profile & Completed Badges
+![Profile](screenshots/profile.png)
+
